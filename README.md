@@ -4,17 +4,15 @@ A theme that makes Claude look like ChatGPT, for the Code tab of the Claude desk
 
 Unofficial: not affiliated with OpenAI or Anthropic.
 
-## Preview
+## Install
 
-These are mockups with a made-up chat, not real screenshots. Sizes and colors follow the real app, but they are still drawings.
+In a local session in the Code tab, run:
 
-**Before**
+```
+/plugin install chatgpt-theme-for-claude --marketplace signorpipo/chatgpt-theme-for-claude
+```
 
-![Mockup of the default dark look](docs/before.svg)
-
-**After**
-
-![Mockup with the theme: blue rounded bubbles and larger text](docs/after.svg)
+Then start a new session.
 
 ## What you get
 
@@ -27,15 +25,11 @@ These are mockups with a made-up chat, not real screenshots. Sizes and colors fo
 - The text is a little larger
 - The sidebar is darker and neutral, without ChatGPT's slightly greenish tint
 
-## Install
+## Preview
 
-In a local session in the Code tab, run:
+![Before and after: with the theme, your messages are blue rounded bubbles, the text is larger and the sidebar is darker](docs/preview.svg)
 
-```
-/plugin install chatgpt-theme-for-claude --marketplace signorpipo/chatgpt-theme-for-claude
-```
-
-Then start a new session.
+<sub>A mockup with a made-up chat, not a real screenshot.</sub>
 
 ## Good to know
 
