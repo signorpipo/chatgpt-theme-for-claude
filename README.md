@@ -1,6 +1,6 @@
 # ChatGPT theme for Claude
 
-A theme that makes Claude look like ChatGPT, for the Code tab of the Claude desktop app.
+A theme that makes Claude look like ChatGPT, for the Code tab of the Claude desktop app. The new colors apply to **dark mode only**; light mode keeps Claude's standard colors.
 
 Unofficial: not affiliated with OpenAI or Anthropic.
 
@@ -16,9 +16,15 @@ Then start a new session.
 
 ## ✨ What you get
 
-- Dark background
-- Your messages in rounded blue bubbles
-- Sans-serif message text
+In both modes:
+
+- Your messages in rounded bubbles
+- Larger, sans-serif message text
+
+In dark mode only:
+
+- Darker background and sidebar
+- Blue message bubbles
 
 ## 🔍 A few small differences
 
@@ -33,8 +39,7 @@ Then start a new session.
 
 ## 💡 Good to know
 
-- The theme **forces dark mode**, even if the app is set to light.
-- Bubbles and text styling need Claude Code 2.1.329 or later.
+- Rounded bubbles and larger text need Claude Code 2.1.329 or later.
 - To remove it, disable the plugin in **Manage plugins** and start a new session.
 
 ## 📄 License

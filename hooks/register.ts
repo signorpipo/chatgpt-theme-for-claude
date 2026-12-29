@@ -2,7 +2,8 @@ import type { Register } from 'claude-code'
 
 import { COLORS } from './colors'
 
-const BASE = { colors: COLORS, overrideColorScheme: 'dark' } as const
+// Colors are set for dark mode only: the empty light half keeps the app's own.
+const BASE = { colors: COLORS }
 
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
@@ -11,7 +12,7 @@ export const register: Register = on => {
         ...BASE,
         style: {
           Text: { fontFamily: ['sans'], fontSize: 16, lineHeight: 22 },
-          UserMessage: { backgroundColor: '#173e76', color: '#ffffff', radius: 22, paddingX: 16, paddingY: 12 },
+          UserMessage: { radius: 22, paddingX: 16, paddingY: 12 },
         },
       })
     } catch (error) {
