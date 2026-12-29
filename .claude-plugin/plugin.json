@@ -1,0 +1,11 @@
+{
+  "name": "chatgpt-theme-for-claude",
+  "displayName": "ChatGPT theme for Claude",
+  "version": "1.0.0",
+  "description": "Unofficial ChatGPT-like theme for Claude Code desktop",
+  "author": { "name": "Elia \"Pipo\" Ducceschi", "url": "https://github.com/signorpipo" },
+  "homepage": "https://github.com/signorpipo/chatgpt-theme-for-claude",
+  "repository": "https://github.com/signorpipo/chatgpt-theme-for-claude",
+  "license": "ISC",
+  "keywords": ["theme", "chatgpt", "dark", "desktop", "mod"]
+}
