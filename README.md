@@ -41,4 +41,4 @@ Then start a new session.
 
 Free to use, modify and share, even commercially, as long as you keep the copyright and license notice. It comes with no warranty.
 
-Full text: [ISC License](LICENSE)
+[ISC License](LICENSE)
