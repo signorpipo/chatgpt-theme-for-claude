@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2500 1360" width="2500" height="1360"><rect width="2500" height="1360" fill="rgb(24, 24, 25)"/>
+<rect x="0" y="0" width="2500" height="43" rx="0" fill="rgb(24, 24, 25)"/>
+<line x1="0" y1="42.5" x2="2500" y2="42.5" stroke="rgb(42, 42, 42)" stroke-width="1"/>
+<text x="16" y="25.26" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(242, 242, 242)" textLength="128.64" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Weekly meal planner</text>
+<text x="2416.19" y="25.26" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(160, 160, 160)" textLength="67.81" lengthAdjust="spacingAndGlyphs" xml:space="preserve">—    ▢    ✕</text>
+<rect x="0" y="43" width="250" height="1317" rx="0" fill="rgb(19, 19, 20)"/>
+<line x1="249.5" y1="43" x2="249.5" y2="1360" stroke="rgb(42, 42, 42)" stroke-width="1"/>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="16" y="60" color="rgb(208, 208, 208)"><path d="M8 3v10M3 8h10"></path></svg>
+<text x="40" y="71.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="27.92" lengthAdjust="spacingAndGlyphs" xml:space="preserve">New</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="16" y="89" color="rgb(208, 208, 208)"><circle cx="7" cy="7" r="4"></circle><path d="m10 10 3 3"></path></svg>
+<text x="40" y="100.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="41.14" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Search</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="16" y="118" color="rgb(208, 208, 208)"><path d="M2 4h4l1.5 2H14v7H2z"></path></svg>
+<text x="40" y="129.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="48.78" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Projects</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="16" y="147" color="rgb(208, 208, 208)"><path d="M3 3v10M7 3v10M10 4l3 9"></path></svg>
+<text x="40" y="158.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="69.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Your library</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="16" y="176" color="rgb(208, 208, 208)"><path d="m5 11-3 3M6 5l5 5-2 2-5-5zM9 5l3-3M11 7l3-3"></path></svg>
+<text x="40" y="187.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="44.66" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Plugins</text>
+<text x="16" y="230.58" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="400" fill="rgb(140, 140, 140)" textLength="36.56" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Pinned</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="16" y="248" color="rgb(208, 208, 208)"><path d="m5 5-3 3 3 3M11 5l3 3-3 3"></path></svg>
+<text x="40" y="259.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="32.36" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Ideas</text>
+<text x="16" y="302.58" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="400" fill="rgb(140, 140, 140)" textLength="70.53" lengthAdjust="spacingAndGlyphs" xml:space="preserve">meal-planner</text>
+<rect x="8" y="313" width="233" height="29" rx="7" fill="rgba(255, 255, 255, 0.07)"/>
+<text x="16" y="331.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="128.64" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Weekly meal planner</text>
+<text x="16" y="360.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="124.52" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Shopping list export</text>
+<text x="16" y="403.58" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="400" fill="rgb(140, 140, 140)" textLength="63.33" lengthAdjust="spacingAndGlyphs" xml:space="preserve">travel-notes</text>
+<text x="16" y="432.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="94.52" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Lisbon itinerary</text>
+<text x="16" y="461.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="103.91" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Packing checklist</text>
+<text x="16" y="504.58" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="400" fill="rgb(140, 140, 140)" textLength="59.28" lengthAdjust="spacingAndGlyphs" xml:space="preserve">garden-log</text>
+<text x="16" y="533.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="114.52" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Watering schedule</text>
+<text x="16" y="562.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="107.86" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Tomato seedlings</text>
+<text x="16" y="591.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="104.41" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Autumn planting</text>
+<text x="16" y="1342.26" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="57.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Alex · Pro</text>
+<rect x="1234.7" y="71" width="344.3" height="46" rx="22" fill="rgb(23, 62, 118)"/>
+<text x="1250.7" y="98.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="rgb(242, 242, 242)" textLength="312.3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Can you help me plan dinners for this week?</text>
+<text x="859" y="154.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="rgb(242, 242, 242)" textLength="367.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Sure. Here is a simple plan with short cooking times:</text>
+<circle cx="866.6" cy="184" r="2.88" fill="rgb(242, 242, 242)"/>
+<text x="881" y="188.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="rgb(242, 242, 242)" textLength="66.23" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Monday:</text>
+<text x="947.23" y="188.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="rgb(242, 242, 242)" textLength="231.81" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> tomato soup with toasted bread</text>
+<circle cx="866.6" cy="206" r="2.88" fill="rgb(242, 242, 242)"/>
+<text x="881" y="210.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="rgb(242, 242, 242)" textLength="65.11" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Tuesday:</text>
+<text x="946.11" y="210.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="rgb(242, 242, 242)" textLength="213.47" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> rice with vegetables and eggs</text>
+<circle cx="866.6" cy="228" r="2.88" fill="rgb(242, 242, 242)"/>
+<text x="881" y="232.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="rgb(242, 242, 242)" textLength="91.05" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Wednesday:</text>
+<text x="972.05" y="232.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="rgb(242, 242, 242)" textLength="217.73" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> pasta with lemon and zucchini</text>
+<text x="859" y="266.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="rgb(242, 242, 242)" textLength="193.06" lengthAdjust="spacingAndGlyphs" xml:space="preserve">I saved the shopping list in </text>
+<rect x="1052.06" y="255" width="91.36" height="17" rx="5" fill="rgb(48, 48, 49)"/>
+<text x="1058.06" y="267.96" font-family="Consolas, monospace" font-size="13.12" font-weight="600" fill="rgb(242, 242, 242)" textLength="79.36" lengthAdjust="spacingAndGlyphs" xml:space="preserve">shopping.md</text>
+<text x="1143.42" y="266.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="rgb(242, 242, 242)" textLength="3.47" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
+<rect x="1122.95" y="285" width="456.05" height="46" rx="22" fill="rgb(23, 62, 118)"/>
+<text x="1138.95" y="312.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="rgb(242, 242, 242)" textLength="424.05" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Great. Can you add a dinner for Thursday, something warm?</text>
+<text x="859" y="368.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="rgb(140, 140, 140)" textLength="169.45" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Edited a file, read a file ›</text>
+<text x="859" y="402.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="rgb(242, 242, 242)" textLength="606.27" lengthAdjust="spacingAndGlyphs" xml:space="preserve">I added a chickpea and spinach stew for Thursday and put the two new ingredients in </text>
+<rect x="1465.27" y="391" width="91.36" height="17" rx="5" fill="rgb(48, 48, 49)"/>
+<text x="1471.27" y="403.96" font-family="Consolas, monospace" font-size="13.12" font-weight="600" fill="rgb(242, 242, 242)" textLength="79.36" lengthAdjust="spacingAndGlyphs" xml:space="preserve">shopping.md</text>
+<text x="1556.63" y="402.94" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="400" fill="rgb(242, 242, 242)" textLength="3.47" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
+<rect x="859.5" y="423.5" width="719" height="99" rx="12" fill="none" stroke="rgb(48, 48, 49)" stroke-width="1"/>
+<text x="874" y="450.92" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="400" fill="rgb(242, 242, 242)" textLength="88.3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Changed 2 files</text>
+<text x="971.3" y="450.92" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="400" fill="rgb(87, 194, 103)" textLength="15.91" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+9</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="874" y="465.5" color="rgb(242, 242, 242)"><path d="M4 2h6l3 3v9H4z"></path></svg>
+<text x="898" y="476.92" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="400" fill="rgb(242, 242, 242)" textLength="54.95" lengthAdjust="spacingAndGlyphs" xml:space="preserve">meals.md</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="874" y="491.5" color="rgb(242, 242, 242)"><path d="M4 2h6l3 3v9H4z"></path></svg>
+<text x="898" y="502.92" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="400" fill="rgb(242, 242, 242)" textLength="75.61" lengthAdjust="spacingAndGlyphs" xml:space="preserve">shopping.md</text>
+<rect x="851.5" y="1184.5" width="735" height="135" rx="14" fill="rgb(36, 36, 37)" stroke="rgb(56, 56, 58)" stroke-width="1"/>
+<text x="868" y="1213.26" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(140, 140, 140)" textLength="97.64" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Type a message</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#d0d0d0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="868" y="1287.5" color="rgb(140, 140, 140)"><path d="M8 3v10M3 8h10"></path></svg>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#d0d0d0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="1517" y="1287.5" color="rgb(140, 140, 140)"><rect x="6" y="2" width="4" height="8" rx="2"></rect><path d="M4 8a4 4 0 0 0 8 0M8 12v2"></path></svg>
+<rect x="1546" y="1281" width="28" height="28" rx="8" fill="rgb(201, 100, 66)"/>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="1552.5" y="1287.5" color="rgb(140, 140, 140)"><path d="M8 13V3M4 7l4-4 4 4"></path></svg>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="859" y="1331.5" color="rgb(160, 160, 160)"><path d="M2 4h4l1.5 2H14v7H2z"></path></svg>
+<text x="880" y="1343.08" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="400" fill="rgb(160, 160, 160)" textLength="70.53" lengthAdjust="spacingAndGlyphs" xml:space="preserve">meal-planner</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="968.53" y="1331.5" color="rgb(160, 160, 160)"><rect x="3" y="3" width="10" height="7" rx="1"></rect><path d="M1 13h14"></path></svg>
+<text x="989.53" y="1343.08" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="400" fill="rgb(160, 160, 160)" textLength="27.23" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Local</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="1034.77" y="1331.5" color="rgb(160, 160, 160)"><circle cx="5" cy="4" r="1.5"></circle><circle cx="5" cy="12" r="1.5"></circle><circle cx="11" cy="5" r="1.5"></circle><path d="M5 5.5v5M11 6.5c0 3-4 3-6 4"></path></svg>
+<text x="1055.77" y="1343.08" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="400" fill="rgb(160, 160, 160)" textLength="26.14" lengthAdjust="spacingAndGlyphs" xml:space="preserve">main</text>
+<line x1="2188.5" y1="43" x2="2188.5" y2="1360" stroke="rgb(42, 42, 42)" stroke-width="1"/>
+<text x="2205" y="87.58" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="400" fill="rgb(140, 140, 140)" textLength="66.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Environment</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="2205" y="105" color="rgb(208, 208, 208)"><rect x="3" y="3" width="10" height="7" rx="1"></rect><path d="M1 13h14"></path></svg>
+<text x="2229" y="116.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="31.78" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Local</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="2205" y="134" color="rgb(208, 208, 208)"><path d="M2 4h4l1.5 2H14v7H2z"></path></svg>
+<text x="2229" y="145.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="82.28" lengthAdjust="spacingAndGlyphs" xml:space="preserve">meal-planner</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="2205" y="163" color="rgb(208, 208, 208)"><circle cx="5" cy="4" r="1.5"></circle><circle cx="5" cy="12" r="1.5"></circle><circle cx="11" cy="5" r="1.5"></circle><path d="M5 5.5v5M11 6.5c0 3-4 3-6 4"></path></svg>
+<text x="2229" y="174.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="30.5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">main</text>
+<text x="2205" y="217.58" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="400" fill="rgb(140, 140, 140)" textLength="42.92" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Outputs</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="2205" y="235" color="rgb(208, 208, 208)"><path d="M4 2h6l3 3v9H4z"></path></svg>
+<text x="2229" y="246.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="59.17" lengthAdjust="spacingAndGlyphs" xml:space="preserve">meals.md</text>
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" x="2205" y="264" color="rgb(208, 208, 208)"><path d="M4 2h6l3 3v9H4z"></path></svg>
+<text x="2229" y="275.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="81.44" lengthAdjust="spacingAndGlyphs" xml:space="preserve">shopping.md</text>
+<text x="2205" y="318.58" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="400" fill="rgb(140, 140, 140)" textLength="45.56" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Changes</text>
+<text x="2205" y="347.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(87, 194, 103)" textLength="17.13" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+9</text>
+<text x="2231.13" y="347.76" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="rgb(208, 208, 208)" textLength="17.13" lengthAdjust="spacingAndGlyphs" xml:space="preserve">−0</text>
+</svg>

@@ -10,11 +10,11 @@ These are mockups with a made-up chat, not real screenshots. Sizes and colors fo
 
 **Before**
 
-![Mockup of the default dark look](docs/before.png)
+![Mockup of the default dark look](docs/before.svg)
 
 **After**
 
-![Mockup with the theme: blue rounded bubbles and larger text](docs/after.png)
+![Mockup with the theme: blue rounded bubbles and larger text](docs/after.svg)
 
 ## What you get
 
