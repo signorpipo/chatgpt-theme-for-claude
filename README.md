@@ -4,6 +4,18 @@ A theme that makes Claude look like ChatGPT, for the Code tab of the Claude desk
 
 Unofficial: not affiliated with OpenAI or Anthropic.
 
+## Preview
+
+These are mockups with a made-up chat, not real screenshots. Sizes and colors follow the real app, but they are still drawings.
+
+**Before**
+
+![Mockup of the default dark look](docs/before.png)
+
+**After**
+
+![Mockup with the theme: blue rounded bubbles and larger text](docs/after.png)
+
 ## What you get
 
 - Dark background
